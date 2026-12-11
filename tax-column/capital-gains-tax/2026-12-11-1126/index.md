@@ -97,26 +97,18 @@ faq:
 \
 **공식 출처**
 
+\
 작성 기준일 : 2026.11.28.
+\
 문서번호 : 사전-2026-법규재산-1234〔법규과-3110〕
+\
 생산일자 : 2026.11.16.
 
-
-*   [국세법령정보시스템 사전답변 원문](https://taxlaw.nts.go.kr/qt/USEQTA002P.do?ntstDcmId=200000000000024487)
-
-
-*   [소득세법 제89조·제95조·제104조 — 2026.7.1. 시행본](https://www.law.go.kr/LSW/lsPdfPrint.do?ancYnChk=0&bylChaChk=N&efGubun=Y&efYd=20260701&joAllCheck=Y&joEfOutPutYn=on&lsiSeq=280405&mokChaChk=N)
-
-
-*   [소득세법 시행령 제154조·제155조·제159조의4·제167조의3·제167조의10 — 양도 당시 2026.7.1. 시행본](https://www.law.go.kr/LSW/lsPdfPrint.do?ancYnChk=0&bylChaChk=N&efGubun=Y&efYd=20260701&joAllCheck=Y&joEfOutPutYn=on&lsiSeq=286211&mokChaChk=N)
-
-
-*   [2026.10.1. 시행 소득세법 시행령 일부개정령 및 부칙 제2조](https://www.law.go.kr/lsRvsDocListP.do?lsId=003956)
-
-
-*   [소득세법 시행령 — 현행 2026.10.1. 시행본](https://www.law.go.kr/LSW/lsPdfPrint.do?ancYnChk=0&bylChaChk=N&efGubun=Y&efYd=20261001&joAllCheck=Y&joEfOutPutYn=on&lsiSeq=290841&mokChaChk=N)
-
-
+* [국세법령정보시스템 사전답변 원문](https://taxlaw.nts.go.kr/qt/USEQTA002P.do?ntstDcmId=200000000000024487)
+* [소득세법 제89조·제95조·제104조 — 2026.7.1. 시행본](https://www.law.go.kr/LSW/lsPdfPrint.do?ancYnChk=0&bylChaChk=N&efGubun=Y&efYd=20260701&joAllCheck=Y&joEfOutPutYn=on&lsiSeq=280405&mokChaChk=N)
+* [소득세법 시행령 제154조·제155조·제159조의4·제167조의3·제167조의10 — 양도 당시 2026.7.1. 시행본](https://www.law.go.kr/LSW/lsPdfPrint.do?ancYnChk=0&bylChaChk=N&efGubun=Y&efYd=20260701&joAllCheck=Y&joEfOutPutYn=on&lsiSeq=286211&mokChaChk=N)
+* [2026.10.1. 시행 소득세법 시행령 일부개정령 및 부칙 제2조](https://www.law.go.kr/lsRvsDocListP.do?lsId=003956)
+* [소득세법 시행령 — 현행 2026.10.1. 시행본](https://www.law.go.kr/LSW/lsPdfPrint.do?ancYnChk=0&bylChaChk=N&efGubun=Y&efYd=20261001&joAllCheck=Y&joEfOutPutYn=on&lsiSeq=290841&mokChaChk=N)
 
 **율광 세무회계**
 \
